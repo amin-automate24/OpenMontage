@@ -1,0 +1,341 @@
+{
+ "fichier": "exports/KIT_YOUTUBE_CINEMA_V6/LE_CARNET_DE_LA_LIBERTE_FR.srt",
+ "octets": 2716,
+ "BOM_UTF8": false,
+ "UTF8_valide": true,
+ "fins_de_ligne": "LF",
+ "finit_par_saut_de_ligne": true,
+ "blocs": 32,
+ "erreurs_de_syntaxe": [],
+ "chevauchements": [],
+ "debut_croissant": true,
+ "durée_min_max_s": [
+  1.05,
+  6.0
+ ],
+ "max_lignes_par_bloc": 2,
+ "max_caractères_par_ligne": 44,
+ "vitesse_lecture_car_par_s_médiane_max": [
+  14.6,
+  17.0
+ ],
+ "balises_ou_caractères_de_contrôle": [],
+ "fin_dernière_réplique_s": 269.0,
+ "caractères_non_ASCII_présents": [
+  " ",
+  "À",
+  "à",
+  "è",
+  "é",
+  "ê",
+  "î",
+  "…"
+ ],
+ "synchro_début : attaque de parole − début de sous-titre, s (min médiane max)": [
+  -0.01,
+  0.11,
+  0.44
+ ],
+ "synchro_début_nb_cues_avec_attaque_trouvée": "28/32",
+ "synchro_fin : fin de parole − fin de sous-titre, s (min médiane max)": [
+  -1.13,
+  -0.55,
+  0.15
+ ],
+ "cues_sans_attaque_de_parole_proche (suite d'une réplique coupée en 2 sous-titres)": [
+  13,
+  17,
+  29,
+  32
+ ],
+ "détail_synchro": [
+  {
+   "n": 1,
+   "début_sous-titre": 7.45,
+   "attaque_parole_la_plus_proche": 7.57,
+   "décalage_début_s": 0.12,
+   "fin_sous-titre": 10.92,
+   "fin_parole_la_plus_proche": 9.89,
+   "décalage_fin_s": -1.03
+  },
+  {
+   "n": 2,
+   "début_sous-titre": 11.75,
+   "attaque_parole_la_plus_proche": 11.89,
+   "décalage_début_s": 0.14,
+   "fin_sous-titre": 14.62,
+   "fin_parole_la_plus_proche": 13.68,
+   "décalage_fin_s": -0.94
+  },
+  {
+   "n": 3,
+   "début_sous-titre": 15.25,
+   "attaque_parole_la_plus_proche": 15.38,
+   "décalage_début_s": 0.13,
+   "fin_sous-titre": 19.78,
+   "fin_parole_la_plus_proche": 19.25,
+   "décalage_fin_s": -0.54
+  },
+  {
+   "n": 4,
+   "début_sous-titre": 20.75,
+   "attaque_parole_la_plus_proche": 20.81,
+   "décalage_début_s": 0.06,
+   "fin_sous-titre": 23.42,
+   "fin_parole_la_plus_proche": 22.87,
+   "décalage_fin_s": -0.55
+  },
+  {
+   "n": 5,
+   "début_sous-titre": 23.75,
+   "attaque_parole_la_plus_proche": 23.82,
+   "décalage_début_s": 0.07,
+   "fin_sous-titre": 26.86,
+   "fin_parole_la_plus_proche": 26.05,
+   "décalage_fin_s": -0.81
+  },
+  {
+   "n": 6,
+   "début_sous-titre": 39.75,
+   "attaque_parole_la_plus_proche": 39.88,
+   "décalage_début_s": 0.13,
+   "fin_sous-titre": 42.54,
+   "fin_parole_la_plus_proche": 41.67,
+   "décalage_fin_s": -0.87
+  },
+  {
+   "n": 7,
+   "début_sous-titre": 42.75,
+   "attaque_parole_la_plus_proche": 42.84,
+   "décalage_début_s": 0.09,
+   "fin_sous-titre": 44.8,
+   "fin_parole_la_plus_proche": 44.53,
+   "décalage_fin_s": -0.27
+  },
+  {
+   "n": 8,
+   "début_sous-titre": 44.95,
+   "attaque_parole_la_plus_proche": 45.08,
+   "décalage_début_s": 0.13,
+   "fin_sous-titre": 48.62,
+   "fin_parole_la_plus_proche": 47.58,
+   "décalage_fin_s": -1.04
+  },
+  {
+   "n": 9,
+   "début_sous-titre": 70.95,
+   "attaque_parole_la_plus_proche": 71.09,
+   "décalage_début_s": 0.14,
+   "fin_sous-titre": 74.42,
+   "fin_parole_la_plus_proche": 74.42,
+   "décalage_fin_s": -0.0
+  },
+  {
+   "n": 10,
+   "début_sous-titre": 77.15,
+   "attaque_parole_la_plus_proche": 77.59,
+   "décalage_début_s": 0.44,
+   "fin_sous-titre": 79.8,
+   "fin_parole_la_plus_proche": 79.68,
+   "décalage_fin_s": -0.12
+  },
+  {
+   "n": 11,
+   "début_sous-titre": 79.88,
+   "attaque_parole_la_plus_proche": 79.87,
+   "décalage_début_s": -0.01,
+   "fin_sous-titre": 84.65,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 12,
+   "début_sous-titre": 91.45,
+   "attaque_parole_la_plus_proche": 91.54,
+   "décalage_début_s": 0.09,
+   "fin_sous-titre": 94.98,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 13,
+   "début_sous-titre": 95.06,
+   "attaque_parole_la_plus_proche": null,
+   "décalage_début_s": null,
+   "fin_sous-titre": 98.72,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 14,
+   "début_sous-titre": 99.7,
+   "attaque_parole_la_plus_proche": 99.85,
+   "décalage_début_s": 0.15,
+   "fin_sous-titre": 102.06,
+   "fin_parole_la_plus_proche": 101.8,
+   "décalage_fin_s": -0.26
+  },
+  {
+   "n": 15,
+   "début_sous-titre": 102.14,
+   "attaque_parole_la_plus_proche": 102.25,
+   "décalage_début_s": 0.11,
+   "fin_sous-titre": 107.51,
+   "fin_parole_la_plus_proche": 106.81,
+   "décalage_fin_s": -0.7
+  },
+  {
+   "n": 16,
+   "début_sous-titre": 126.45,
+   "attaque_parole_la_plus_proche": 126.53,
+   "décalage_début_s": 0.08,
+   "fin_sous-titre": 129.49,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 17,
+   "début_sous-titre": 129.57,
+   "attaque_parole_la_plus_proche": null,
+   "décalage_début_s": null,
+   "fin_sous-titre": 132.26,
+   "fin_parole_la_plus_proche": 131.31,
+   "décalage_fin_s": -0.95
+  },
+  {
+   "n": 18,
+   "début_sous-titre": 134.25,
+   "attaque_parole_la_plus_proche": 134.41,
+   "décalage_début_s": 0.16,
+   "fin_sous-titre": 137.23,
+   "fin_parole_la_plus_proche": 137.25,
+   "décalage_fin_s": 0.02
+  },
+  {
+   "n": 19,
+   "début_sous-titre": 137.55,
+   "attaque_parole_la_plus_proche": 137.69,
+   "décalage_début_s": 0.14,
+   "fin_sous-titre": 139.2,
+   "fin_parole_la_plus_proche": 138.4,
+   "décalage_fin_s": -0.8
+  },
+  {
+   "n": 20,
+   "début_sous-titre": 139.3,
+   "attaque_parole_la_plus_proche": 139.36,
+   "décalage_début_s": 0.06,
+   "fin_sous-titre": 145.3,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 21,
+   "début_sous-titre": 166.45,
+   "attaque_parole_la_plus_proche": 166.56,
+   "décalage_début_s": 0.11,
+   "fin_sous-titre": 169.68,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 22,
+   "début_sous-titre": 182.45,
+   "attaque_parole_la_plus_proche": 182.55,
+   "décalage_début_s": 0.1,
+   "fin_sous-titre": 185.57,
+   "fin_parole_la_plus_proche": 185.11,
+   "décalage_fin_s": -0.46
+  },
+  {
+   "n": 23,
+   "début_sous-titre": 199.45,
+   "attaque_parole_la_plus_proche": 199.55,
+   "décalage_début_s": 0.1,
+   "fin_sous-titre": 203.83,
+   "fin_parole_la_plus_proche": 203.98,
+   "décalage_fin_s": 0.15
+  },
+  {
+   "n": 24,
+   "début_sous-titre": 216.62,
+   "attaque_parole_la_plus_proche": 216.84,
+   "décalage_début_s": 0.22,
+   "fin_sous-titre": 221.62,
+   "fin_parole_la_plus_proche": 221.18,
+   "décalage_fin_s": -0.44
+  },
+  {
+   "n": 25,
+   "début_sous-titre": 221.7,
+   "attaque_parole_la_plus_proche": 221.81,
+   "décalage_début_s": 0.11,
+   "fin_sous-titre": 224.42,
+   "fin_parole_la_plus_proche": 224.24,
+   "décalage_fin_s": -0.18
+  },
+  {
+   "n": 26,
+   "début_sous-titre": 240.45,
+   "attaque_parole_la_plus_proche": 240.55,
+   "décalage_début_s": 0.1,
+   "fin_sous-titre": 245.05,
+   "fin_parole_la_plus_proche": 244.69,
+   "décalage_fin_s": -0.36
+  },
+  {
+   "n": 27,
+   "début_sous-titre": 250.15,
+   "attaque_parole_la_plus_proche": 250.26,
+   "décalage_début_s": 0.11,
+   "fin_sous-titre": 252.61,
+   "fin_parole_la_plus_proche": 251.54,
+   "décalage_fin_s": -1.07
+  },
+  {
+   "n": 28,
+   "début_sous-titre": 253.55,
+   "attaque_parole_la_plus_proche": 253.7,
+   "décalage_début_s": 0.15,
+   "fin_sous-titre": 258.3,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 29,
+   "début_sous-titre": 258.38,
+   "attaque_parole_la_plus_proche": null,
+   "décalage_début_s": null,
+   "fin_sous-titre": 260.9,
+   "fin_parole_la_plus_proche": 260.34,
+   "décalage_fin_s": -0.56
+  },
+  {
+   "n": 30,
+   "début_sous-titre": 261.55,
+   "attaque_parole_la_plus_proche": 261.68,
+   "décalage_début_s": 0.13,
+   "fin_sous-titre": 262.6,
+   "fin_parole_la_plus_proche": 262.24,
+   "décalage_fin_s": -0.36
+  },
+  {
+   "n": 31,
+   "début_sous-titre": 262.68,
+   "attaque_parole_la_plus_proche": 262.91,
+   "décalage_début_s": 0.23,
+   "fin_sous-titre": 265.01,
+   "fin_parole_la_plus_proche": null,
+   "décalage_fin_s": null
+  },
+  {
+   "n": 32,
+   "début_sous-titre": 265.1,
+   "attaque_parole_la_plus_proche": null,
+   "décalage_début_s": null,
+   "fin_sous-titre": 269.0,
+   "fin_parole_la_plus_proche": 267.87,
+   "décalage_fin_s": -1.13
+  }
+ ]
+}
